@@ -1,8 +1,7 @@
 import axios from "axios";
 import { useEffect, useState, useRef } from "react";
-import WaveSurfer from "wavesurfer.js";
-
-const API = "http://localhost:5000";
+import WaveSurfer from "wavesurfer.js"
+ const API = "https://music-generator-1-lzip.onrender.com";
 
 function App(){
 
